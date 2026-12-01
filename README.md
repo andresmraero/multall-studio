@@ -1,14 +1,24 @@
 # Multall Studio
 
-A desktop application for the turbomachinery design system **Multall-open** by
-**J. D. Denton** (Meangen → Stagen → Multall). It adds a modern interface on top of
-Denton's programs for academic use: project set-up, instant 1D preview, 3D blade and grid
-views, live convergence monitoring, parametric, off-design and grid-independence studies,
-statistics and post-processing.
+A desktop application and Python toolkit that turns the turbomachinery design system
+**Multall-open** by **J. D. Denton** (Meangen → Stagen → Multall) into a complete workflow
+for design studies, with a modern interface for academic use.
 
-> **All flow calculations are done by Denton's Meangen, Stagen and Multall.**
-> Multall Studio only prepares their inputs, runs them and analyses their outputs.
-> Please cite Denton (2017) — see [NOTICE.md](NOTICE.md).
+Beyond the interface, it adds capabilities that the original programs do not have:
+
+- **Parametric and batch studies**: hundreds of designs generated, run in parallel and
+  collected automatically — full-factorial grids, lists of designs, Latin hypercube and
+  Gaussian sampling — with resume, clean stop and continuation of unconverged cases.
+- **Off-design studies** from a converged solution (speed, inlet conditions, back pressure).
+- **Grid-independence studies** with Richardson extrapolation and GCI.
+- **Statistics and sensitivity analysis** of the results (correlations, SRC, PRCC,
+  main effects), φ–ψ maps and an Excel report.
+- **Instant 1D preview and input validation**, live convergence monitoring, 3D views of
+  blades and grid, and export to ParaView, Matlab and STL.
+
+> **The flow physics and numerics are entirely Denton's:** every case is computed by his
+> Meangen, Stagen and Multall. Multall Studio automates how they are set up, run in large
+> numbers and analysed. Please cite Denton (2017) — see [NOTICE.md](NOTICE.md).
 
 *Versión en español más abajo.*
 
@@ -80,11 +90,14 @@ that licence and is redistributed with attribution; see [NOTICE.md](NOTICE.md).*
 
 ## En español
 
-**Multall Studio** es una aplicación de escritorio para el sistema de diseño de
-turbomáquinas **Multall-open** de **J. D. Denton**. Todo el cálculo lo hacen Meangen,
-Stagen y Multall; la aplicación prepara las entradas, los ejecuta y analiza los resultados
-(diseño individual, barridos, off-design, independencia de malla, estadística y
-sensibilidad, vista 3D).
+**Multall Studio** es una aplicación de escritorio y un paquete de Python que convierten el
+sistema de diseño de turbomáquinas **Multall-open** de **J. D. Denton** en un flujo de
+trabajo completo para estudios de diseño. Además de la interfaz, añade lo que los programas
+originales no tienen: estudios paramétricos y en masa en paralelo (rejilla, listas de
+diseños, hipercubo latino), off-design a partir de una solución convergida, estudios de
+independencia de malla (Richardson y GCI), estadística y análisis de sensibilidad, vista
+previa 1D con validación, seguimiento en vivo y vista 3D. Todo el cálculo fluido lo hacen
+Meangen, Stagen y Multall de Denton.
 
 - **Descarga:** instalador para Windows en [Releases](../../releases).
 - **Manual:** [docs/Manual_Multall_Studio.pdf](docs/Manual_Multall_Studio.pdf).
