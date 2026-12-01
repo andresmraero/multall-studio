@@ -1,0 +1,21 @@
+{
+  "_nota": "Mapa tipo Smith (Figs. 6.3-6.4). 'pairs' en lugar de 'grid' empareja los valores en vez de combinarlos.",
+  "type": "grid",
+  "jobs": 2,
+  "params": {
+    "phi": [
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5
+    ],
+    "psi": [
+      0.9,
+      1.0,
+      1.1,
+      1.2,
+      1.3
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "_nota": "Barrido corto para probar: 4 casos de 1500 pasos en 2 procesos (unos 5-8 minutos). Los resultados no están convergidos del todo; para estudios reales quita 'solver.nsteps_max'.",
+  "type": "grid",
+  "jobs": 2,
+  "params": {
+    "phi": [0.35, 0.45],
+    "psi": [1.0, 1.2],
+    "solver.nsteps_max": [1500]
+  }
+}

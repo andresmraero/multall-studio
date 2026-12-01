@@ -1,0 +1,81 @@
+{
+  "name": "tfg_2etapas_tip",
+  "description": "2 etapas con huelgo de punta del 2 % del span en los rotores (apartado 7.3).",
+  "gas": {
+    "rgas": 287.5,
+    "gamma": 1.33
+  },
+  "inlet": {
+    "p0_bar": 3.553,
+    "t0_k": 1190.8
+  },
+  "machine": {
+    "turbo_type": "T",
+    "n_stages": 2,
+    "design_radius_at": "M",
+    "rpm": 7000,
+    "mass_flow": 15.0,
+    "stage": {
+      "reaction": 0.5,
+      "flow_coeff": 0.35,
+      "loading_coeff": 0.9,
+      "radius": 0.65,
+      "axial_chord_1": 0.063,
+      "axial_chord_2": 0.052,
+      "row_gap": 0.28,
+      "stage_gap": 0.34,
+      "blockage_le": 0.0,
+      "blockage_te": 0.02,
+      "eta_guess": 0.9,
+      "deviation_1": 1.0,
+      "deviation_2": 1.0,
+      "incidence_1": -1.0,
+      "incidence_2": -2.0,
+      "frac_twist": 1.0,
+      "qo_le_1": 92.0,
+      "qo_te_1": 88.0,
+      "qo_le_2": 88.0,
+      "qo_te_2": 92.0
+    },
+    "stages": null,
+    "thickness": [
+      [
+        0.3,
+        0.45
+      ],
+      [
+        0.3,
+        0.45
+      ],
+      [
+        0.3,
+        0.45
+      ]
+    ]
+  },
+  "solver": {
+    "nsteps_max": 5000,
+    "conlim": 0.001,
+    "cfl": null,
+    "ilos": null,
+    "timeout_s": null,
+    "flow_window_frac": 0.1,
+    "flow_tolerance": 0.005,
+    "econt_max": 0.01
+  },
+  "tip_gap": {
+    "enabled": true,
+    "frac_le": 0.02,
+    "frac_te": 0.02,
+    "n_cells": 4,
+    "rows": null
+  },
+  "executables": {
+    "folder": "../bin",
+    "meangen": "",
+    "stagen": "",
+    "multall": "",
+    "use_pty": null
+  },
+  "workdir": "../runs"
+}

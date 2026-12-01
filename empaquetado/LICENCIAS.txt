@@ -1,0 +1,26 @@
+Multall Studio — componentes y licencias
+=======================================
+
+Multall Studio y el paquete multall_tool se desarrollaron a partir del TFG de Andrés Moya
+Rodríguez para ejecutar y analizar los programas de J. D. Denton.
+
+Programas de cálculo (carpeta bin):
+  meangen.exe   Meangen 17.4      } J. D. Denton (Whittle Laboratory, Universidad de Cambridge).
+  stagen.exe    Stagen 18.1       } Compilados para Windows con gfortran a partir de los fuentes
+  multall.exe   Multall-open 20.9 } de la distribución Multall-open, con dos cambios: sin la
+                                     apertura de /dev/tty y con los límites de malla reducidos a
+                                     48×1200×64 (ver fuentes_windows del proyecto).
+                                     Multall-open se distribuye libremente sin licencia explícita;
+                                     sus derechos son de J. D. Denton. Se incluye con atribución y
+                                     para uso académico sin ánimo de lucro.
+                                     Web: https://sites.google.com/view/multall-turbomachinery-design
+                                     Cita: Denton, J. D. (2017), J. Turbomach. 139(12), 121001.
+
+Bibliotecas de Python incluidas:
+  Qt 6 / PySide6 (Qt for Python)  LGPL v3     https://www.qt.io/  https://doc.qt.io/qtforpython/
+  NumPy, SciPy, pandas            BSD 3-Clause
+  Matplotlib                      licencia Matplotlib (tipo PSF/BSD)
+  openpyxl                        MIT
+  Python                          PSF License
+Qt se distribuye como bibliotecas dinámicas sin modificar (carpeta _internal), que pueden
+sustituirse por otras compatibles.

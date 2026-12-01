@@ -1,0 +1,17 @@
+{
+  "_nota": "Despegue (apartado 6.3) a partir del stage_new.dat del caso de diseño. rpm 5000->6100, P0 355,3->812,4 kPa, T0 1190,8->1225,6 K. La presión de salida se escala con pt_scale·pdown_scale.",
+  "type": "offdesign",
+  "jobs": 1,
+  "base_stage_file": "../runs/tfg_3etapas/stage_new.dat",
+  "scales": {
+    "rpm_scale": [
+      1.22
+    ],
+    "pt_scale": [
+      2.2865
+    ],
+    "tt_scale": [
+      1.0292
+    ]
+  }
+}

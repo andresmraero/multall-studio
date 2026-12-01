@@ -1,0 +1,10 @@
+# Entorno aislado para construir el .exe (lo crea construir.bat en _build\venv).
+# Mismas versiones principales que el Anaconda con el que se ha desarrollado y probado.
+PySide6-Essentials==6.9.2
+shiboken6==6.9.2
+numpy>=2.0,<2.4
+scipy>=1.14,<1.17
+matplotlib>=3.9,<3.11
+pandas>=2.2,<3
+openpyxl>=3.1
+pyinstaller>=6.10

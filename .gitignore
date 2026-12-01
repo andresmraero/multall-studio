@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build outputs (the installer is published in GitHub Releases, not in the repo)
+_build/
+dist/
+build/
+*.spec.bak
+
+# Compiled Denton programs (build them with fuentes_windows/compilar_windows.bat,
+# or use the installer from Releases)
+bin/*
+!bin/LEEME.txt
+
+# Results of runs and studies
+runs/
+ejemplos/runs/
+*.log
+
+# Local tools / scratch
+_wheels_linux/
+fuentes_windows/conda_gfortran/
+_*.bat
+pruebas/diag_out/

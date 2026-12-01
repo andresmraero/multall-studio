@@ -1,0 +1,30 @@
+{
+  "_nota": "Muestreo por hipercubo latino ('lhs') o gaussiano recortado ('gaussian', como Xu & Lou). Cualquier parámetro del proyecto vale (ruta con puntos o alias).",
+  "type": "sample",
+  "n": 40,
+  "method": "lhs",
+  "seed": 42,
+  "jobs": 2,
+  "ranges": {
+    "phi": [
+      0.35,
+      0.45
+    ],
+    "psi": [
+      0.9,
+      1.25
+    ],
+    "radius": [
+      0.6,
+      0.7
+    ],
+    "machine.stage.axial_chord_1": [
+      0.058,
+      0.068
+    ],
+    "machine.stage.row_gap": [
+      0.24,
+      0.32
+    ]
+  }
+}

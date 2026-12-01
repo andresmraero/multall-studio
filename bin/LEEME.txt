@@ -1,0 +1,2 @@
+Linux: meangen, stagen, multall.x
+Windows: meangen.exe, stagen.exe, multall.exe (se generan con fuentes_windows\compilar_windows.bat)

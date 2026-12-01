@@ -1,0 +1,81 @@
+{
+  "name": "compresor_3etapas",
+  "description": "Compresor axial de 3 etapas de ejemplo (aire a 1,013 bar y 288 K): φ=0,55, ψ=0,35, R=0,6, r=0,30 m, 9000 rpm, 15 kg/s. Espesores, ángulos QO y desviación por defecto de Meangen para compresores. Con 5000 pasos converge en ≈3300: η_tt 0,914, relación de presiones 2,24, 1,19 MW absorbidos, 14,45 kg/s.",
+  "gas": {
+    "rgas": 287.05,
+    "gamma": 1.4
+  },
+  "inlet": {
+    "p0_bar": 1.013,
+    "t0_k": 288.15
+  },
+  "machine": {
+    "turbo_type": "C",
+    "n_stages": 3,
+    "design_radius_at": "M",
+    "rpm": 9000.0,
+    "mass_flow": 15.0,
+    "stage": {
+      "reaction": 0.6,
+      "flow_coeff": 0.55,
+      "loading_coeff": 0.35,
+      "radius": 0.3,
+      "axial_chord_1": 0.04,
+      "axial_chord_2": 0.04,
+      "row_gap": 0.25,
+      "stage_gap": 0.5,
+      "blockage_le": 0.0,
+      "blockage_te": 0.0,
+      "eta_guess": 0.9,
+      "deviation_1": 5.0,
+      "deviation_2": 5.0,
+      "incidence_1": -2.0,
+      "incidence_2": -2.0,
+      "frac_twist": 1.0,
+      "qo_le_1": 88.0,
+      "qo_te_1": 92.0,
+      "qo_le_2": 92.0,
+      "qo_te_2": 88.0
+    },
+    "stages": null,
+    "thickness": [
+      [
+        0.075,
+        0.4
+      ],
+      [
+        0.075,
+        0.4
+      ],
+      [
+        0.075,
+        0.4
+      ]
+    ]
+  },
+  "solver": {
+    "nsteps_max": 5000,
+    "conlim": 0.001,
+    "cfl": null,
+    "ilos": null,
+    "timeout_s": null,
+    "flow_window_frac": 0.1,
+    "flow_tolerance": 0.005,
+    "econt_max": 0.01
+  },
+  "tip_gap": {
+    "enabled": false,
+    "frac_le": 0.02,
+    "frac_te": 0.02,
+    "n_cells": 4,
+    "rows": null
+  },
+  "executables": {
+    "folder": "../bin",
+    "meangen": "",
+    "stagen": "",
+    "multall": "",
+    "use_pty": null
+  },
+  "workdir": "../runs"
+}

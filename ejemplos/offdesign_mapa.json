@@ -1,0 +1,21 @@
+{
+  "_nota": "Mapa off-design (Fig. 7.1): velocidad x relación de presiones.",
+  "type": "offdesign",
+  "jobs": 2,
+  "base_stage_file": "../runs/tfg_3etapas/stage_new.dat",
+  "scales": {
+    "rpm_scale": [
+      0.6,
+      0.8,
+      1.0,
+      1.2
+    ],
+    "pdown_scale": [
+      0.7,
+      0.85,
+      1.0,
+      1.2,
+      1.4
+    ]
+  }
+}
